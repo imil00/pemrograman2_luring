@@ -1,0 +1,24 @@
+[
+    {
+        "no_registrasi": "SN-817",
+        "nama": "yanti",
+        "profesi": "dosen",
+        "instansi": "y",
+        "topik": "ML",
+        "biaya": 100000,
+        "status": "Lunas",
+        "hadir": "Tidak Hadir",
+        "sertifikat": "Tidak Ada"
+    },
+    {
+        "no_registrasi": "SN-261",
+        "nama": "Sri",
+        "profesi": "peneliti",
+        "instansi": "yaa",
+        "topik": "AI",
+        "biaya": 75000,
+        "status": "Lunas",
+        "hadir": "Tidak Hadir",
+        "sertifikat": "Tidak Ada"
+    }
+]
